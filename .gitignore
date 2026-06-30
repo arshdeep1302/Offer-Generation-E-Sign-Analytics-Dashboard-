@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Streamlit Cache
+.streamlit/
+
+# Reports
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
